@@ -1,0 +1,51 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  transition: background 0.2s ease;
+  padding: 0;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  &-edge {
+    &-left {
+      margin-left: -8px;
+    }
+    &-right {
+      margin-right: -8px;
+    }
+  }
+}
+
+.solid {
+  background: currentColor;
+  color: #fff;
+
+  &:hover {
+    filter: brightness(0.9);
+  }
+}
+
+.outline {
+  border: 1px solid currentColor;
+  color: currentColor;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+}
+
+.ghost {
+  background: transparent;
+  color: currentColor;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+}

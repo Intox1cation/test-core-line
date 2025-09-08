@@ -1,0 +1,1 @@
+export { ArticleListIndex as ArticleListModule } from './components/ArticleListIndex';

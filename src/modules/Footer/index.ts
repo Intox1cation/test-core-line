@@ -1,0 +1,1 @@
+export { FooterIndex as FooterModule } from './components/FooterIndex';

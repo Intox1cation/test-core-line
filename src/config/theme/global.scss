@@ -1,0 +1,55 @@
+html {
+  height: 100%;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
+
+body {
+  height: 100%;
+}
+
+body,
+p,
+li {
+  font-family: "Lato", serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+:is(body, p, span, li) {
+  text-wrap-style: stable;
+  text-wrap-style: pretty;
+}
+
+picture,
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+img {
+  object-fit: cover;
+  object-position: center;
+}
+
+a {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  appearance: none;
+  user-select: none;
+  text-decoration: none;
+}
+
+svg {
+  width: inherit;
+  height: inherit;
+
+  fill: currentColor;
+}
+
+.container {
+  width: var(--container);
+  padding-inline: var(--container-padding);
+}

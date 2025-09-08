@@ -1,0 +1,8 @@
+.icon {
+  display: inline-block;
+  vertical-align: middle;
+  & svg {
+    fill: currentColor;
+    color: currentColor;
+  }
+}

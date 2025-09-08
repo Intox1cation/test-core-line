@@ -1,0 +1,1 @@
+export { HeaderIndex as HeaderModule } from './components/HeaderIndex';

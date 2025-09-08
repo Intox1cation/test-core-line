@@ -1,0 +1,11 @@
+.article-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  &-caption {
+    &:not(:first-child) {
+      margin-block: 16px;
+    }
+  }
+}
